@@ -1,9 +1,10 @@
 import { useState, useEffect } from 'react';
 import Papa from 'papaparse';
 
-// The specific Sheet ID and GID for the "Process_Requests" sheet
+// SECURITY UPDATE: Point this GID specifically to your "Public_View" tab
+// This prevents the app from downloading sensitive columns (like phone numbers)
 const SHEET_ID = '1AM6fMxr0aR7FHmmL4iQJCk7T_BzMTY17SyQdZ1xG-28';
-const GID = '2068828979'; // This points specifically to the Process_Requests sheet based on your URL
+const GID = '44446723';
 
 export const useSheetData = () => {
   const [data, setData] = useState([]);
